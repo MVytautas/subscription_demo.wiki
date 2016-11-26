@@ -6,10 +6,11 @@ Manual setup guide
 ----------------
 
 # clone the source from git
-git clone https://github.com/MVytautas/subscription_demo.git
+git clone https://github.com/MVytautas/subscription_demo.git && cd subscription_demo
 
 # add VENV system variable
-export VENV={{path}}/subscription_demo/env/
+export VENV=$(pwd)/env
+
 
 cd subscription_demo/
 
