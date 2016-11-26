@@ -9,7 +9,7 @@ Manual setup guide
 git clone https://github.com/MVytautas/subscription_demo.git
 
 # add VENV system variable
-export VENV=subscription_demo/env/
+export VENV={{path}}/subscription_demo/env/
 
 cd subscription_demo/
 
