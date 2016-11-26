@@ -1,9 +1,14 @@
-
 Subscriptions README
 ==================
 
 Manual setup guide
 ----------------
+
+## Pre-conditions
+# python3.4 and pip3 have to be installed in advance
+
+# install virtualenv package using pip
+pip3 install virtualenv
 
 # clone the source from git
 git clone https://github.com/MVytautas/subscription_demo.git && cd subscription_demo
