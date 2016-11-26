@@ -6,12 +6,12 @@ Manual setup guide
 ----------------
 
 # clone the source from git
-git clone https://github.com/MVytautas/subscription_demo.git app/
+git clone https://github.com/MVytautas/subscription_demo.git
 
 # add VENV system variable
-export VENV=app/env/
+export VENV=subscription_demo/env/
 
-cd app/
+cd subscription_demo/
 
 # initialize virtual environment
 virtualenv -p python3.4 $VENV
