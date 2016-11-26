@@ -27,7 +27,7 @@ $VENV/bin/initialize_subscriptions_db development.ini
 source $VENV/bin/activate
 
 # run development server
-$VENV/bin/pserve development.ini --reload'
+$VENV/bin/pserve development.ini --reload
 
 # view the project 
 [browser] http://localhost:6543
