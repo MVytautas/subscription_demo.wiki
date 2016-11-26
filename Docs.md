@@ -1,0 +1,32 @@
+
+Subscriptions README
+==================
+
+Manual setup guide
+----------------
+
+# clone the source from git
+git clone https://github.com/MVytautas/subscription_demo.git app/
+
+# add VENV system variable
+export VENV=app/env/
+
+cd app/
+
+# initialize virtual environment
+virtualenv -p python3.4 $VENV
+
+# install setuptools
+$VENV/bin/pip3 install --upgrade pip setuptools
+
+# install all the packages by the pyramid app
+$VENV/bin/python3.4 setup.py develop
+
+# initialize database 
+$VENV/bin/initialize_subscriptions_db development.ini
+
+# run development server
+$VENV/bin/pserve development.ini --reload'
+
+# view the project 
+[browser] http://localhost:6543
