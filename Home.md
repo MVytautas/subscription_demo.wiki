@@ -1,4 +1,4 @@
-Welcome to the subscription_demo wiki!
+Welcome to the Launchform wiki!
 
 Framework documentation
 
