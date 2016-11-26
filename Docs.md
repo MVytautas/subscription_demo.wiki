@@ -11,9 +11,6 @@ git clone https://github.com/MVytautas/subscription_demo.git && cd subscription_
 # add VENV system variable
 export VENV=$(pwd)/env
 
-
-cd subscription_demo/
-
 # initialize virtual environment
 virtualenv -p python3.4 $VENV
 
