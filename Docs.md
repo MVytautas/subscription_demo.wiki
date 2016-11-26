@@ -23,6 +23,9 @@ $VENV/bin/python3.4 setup.py develop
 # initialize database 
 $VENV/bin/initialize_subscriptions_db development.ini
 
+# activate virtual environment just in case
+source $VENV/bin/activate
+
 # run development server
 $VENV/bin/pserve development.ini --reload'
 
